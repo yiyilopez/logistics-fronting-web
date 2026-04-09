@@ -1,12 +1,7 @@
-/**
- * Configuración de la API base
- * Ajusta la URL según tu entorno (local, producción, etc.)
- */
+
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080'
 
-/**
- * Realiza una petición HTTP con manejo de errores
- */
+
 export async function apiCall(endpoint, options = {}) {
   const url = `${API_BASE_URL}${endpoint}`
   const headers = {
